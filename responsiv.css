@@ -40,6 +40,11 @@
 }
 
 @media (max-width:930px) {
+
+    .s3ProducktsContainer{
+        justify-content: space-around;
+    }
+
     .burgerManu {
         display: flex;
     }
